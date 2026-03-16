@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miabesite AB - Sécurité & Proximité</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Couleurs extraites de votre logo */
+        :root {
+            --miabe-orange: #F37021;
+            --miabe-black: #000000;
+        }
+        .bg-miabe-orange { background-color: var(--miabe-orange); }
+        .text-miabe-orange { color: var(--miabe-orange); }
+        .border-miabe-orange { border-color: var(--miabe-orange); }
+        
+        .sos-pulse {
+            animation: pulse-orange 2s infinite;
+        }
+        @keyframes pulse-orange {
+            0% { box-shadow: 0 0 0 0 rgba(243, 112, 33, 0.7); }
+            70% { box-shadow: 0 0 0 20px rgba(243, 112, 33, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(243, 112, 33, 0); }
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url('https://images.unsplash.com/photo-1621905252507-b354bc2d1854?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+    <!-- BARRE DE NAVIGATION -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-2 flex justify-between items-center">
+            <!-- LOGO INTEGRÉ -->
+            <div class="flex items-center">
+                <img src="https://i.postimg.cc/L5x2jgcp/logo.jpg" alt="Logo Miabesite AB" class="h-14 md:h-20 w-auto">
+            </div>
+            
+            <!-- MENU -->
+            <div class="hidden md:flex space-x-8 font-bold text-gray-800 uppercase text-sm tracking-widest">
+                <a href="#" class="hover:text-miabe-orange transition">Accueil</a>
+                <a href="#" class="hover:text-miabe-orange transition">Trouver un Pro</a>
+                <a href="#" class="hover:text-miabe-orange transition">Restaurants</a>
+                <a href="#" class="bg-black text-white px-6 py-2 rounded-full hover:bg-miabe-orange transition">S'inscrire</a>
+            </div>
+            
+            <div class="md:hidden text-2xl">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- SECTION HERO -->
+    <header class="hero-section text-white py-24 px-4 text-center">
+        <div class="container mx-auto">
+            <h1 class="text-4xl md:text-6xl font-black mb-6 uppercase tracking-tighter">
+                L'artisan de votre <span class="text-miabe-orange">Quartier</span>,<br> la sécurité en plus.
+            </h1>
+            <p class="text-lg md:text-xl mb-10 max-w-3xl mx-auto font-light leading-relaxed">
+                Ne risquez plus d'incendies à cause de la distance. Trouvez instantanément l'électricien, le plombier ou le maçon le plus proche de chez vous pour une intervention rapide.
+            </p>
+
+            <!-- BOUTON SOS -->
+            <div class="mb-12">
+                <a href="#" class="sos-pulse inline-flex items-center bg-miabe-orange text-white text-xl md:text-2xl font-bold py-4 px-10 rounded-full hover:scale-105 transition transform">
+                    <i class="fas fa-bolt mr-3"></i> SOS URGENCE PROCHE
+                </a>
+            </div>
+
+            <!-- BARRE DE RECHERCHE -->
+            <div class="bg-white p-3 rounded-2xl max-w-5xl mx-auto flex flex-col md:flex-row gap-2 shadow-2xl">
+                <div class="flex-1 flex items-center px-4 border-b md:border-b-0 md:border-r border-gray-100">
+                    <i class="fas fa-tools text-gray-400 mr-3"></i>
+                    <select class="w-full py-4 text-black bg-transparent outline-none font-semibold">
+                        <option>Quel métier cherchez-vous ?</option>
+                        <option>Électricien</option>
+                        <option>Plombier</option>
+                        <option>Maçon / Ferrailleur</option>
+                        <option>Décorateur / Décoratrice</option>
+                        <option>Restaurant</option>
+                    </select>
+                </div>
+                <div class="flex-1 flex items-center px-4">
+                    <i class="fas fa-map-marker-alt text-miabe-orange mr-3"></i>
+                    <input type="text" placeholder="Votre quartier / Ville" class="w-full py-4 text-black outline-none font-semibold bg-transparent">
+                </div>
+                <button class="bg-black text-white px-12 py-4 rounded-xl font-bold hover:bg-miabe-orange transition uppercase tracking-widest">
+                    RECHERCHER
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- LES PROBLEMES QUE NOUS RESOLVONS -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-black text-black uppercase">Notre Mission</h2>
+                <div class="h-2 w-24 bg-miabe-orange mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="flex items-start">
+                        <div class="bg-miabe-orange text-white p-4 rounded-2xl mr-6 shadow-lg">
+                            <i class="fas fa-fire-alt text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Prévenir les Incendies</h3>
+                            <p class="text-gray-600">Beaucoup de dégâts arrivent car l'électricien est trop loin. Nous référençons ceux qui sont à deux pas de chez vous.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-black text-white p-4 rounded-2xl mr-6 shadow-lg">
+                            <i class="fas fa-user-graduate text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Valoriser les Compétences</h3>
+                            <p class="text-gray-600">Plus de chômage pour les artisans qualifiés. Nous donnons de la visibilité à ceux qui n'ont pas de réseau.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <div class="bg-miabe-orange text-white p-4 rounded-2xl mr-6 shadow-lg">
+                            <i class="fas fa-id-card text-2xl"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold mb-2">Transparence Totale</h3>
+                            <p class="text-gray-600">Identité, localité et spécialité vérifiées pour chaque travailleur inscrit sur Miabesite AB.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="rounded-3xl overflow-hidden shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&q=80" alt="Artisan au travail" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black text-white py-16">
+        <div class="container mx-auto px-4 grid md:grid-cols-4 gap-12">
+            <div class="col-span-1 md:col-span-2">
+                <img src="https://i.postimg.cc/L5x2jgcp/logo.jpg" alt="Logo" class="h-20 mb-6 brightness-125">
+                <p class="text-gray-400 max-w-sm">
+                    Miabesite AB : La plateforme qui connecte les talents de nos quartiers pour des interventions rapides, sûres et efficaces.
+                </p>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 border-b border-miabe-orange pb-2 inline-block">Services</h4>
+                <ul class="text-gray-400 space-y-3">
+                    <li><a href="#" class="hover:text-miabe-orange">Électricité d'urgence</a></li>
+                    <li><a href="#" class="hover:text-miabe-orange">Plomberie & Travaux</a></li>
+                    <li><a href="#" class="hover:text-miabe-orange">Décoration & Événements</a></li>
+                    <li><a href="#" class="hover:text-miabe-orange">Menus Restaurants</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-lg mb-6 border-b border-miabe-orange pb-2 inline-block">Rejoignez-nous</h4>
+                <p class="text-gray-400 mb-4">Vous êtes un artisan qualifié ?</p>
+                <button class="bg-miabe-orange text-white w-full py-3 rounded-lg font-bold hover:bg-white hover:text-black transition">S'INSCRIRE</button>
+                <div class="flex space-x-4 mt-6 text-2xl">
+                    <a href="#"><i class="fab fa-facebook hover:text-miabe-orange"></i></a>
+                    <a href="#"><i class="fab fa-whatsapp hover:text-green-500"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-16 pt-8 border-t border-gray-900 text-gray-500 text-sm">
+            &copy; 2024 Miabesite AB. Tous droits réservés. Conception Proximité.
+        </div>
+    </footer>
+
+</body>
+</html>
